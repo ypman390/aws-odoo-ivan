@@ -4,39 +4,39 @@ El objetivo es construir una infraestructura segura, escalable y de alta disponi
 
 
 
-\---
+---
 
 
 
-\## Objetivos del proyecto
+## Objetivos del proyecto
 
 
 
-1\. Diseñar una infraestructura de red segura en AWS.
+1. Diseñar una infraestructura de red segura en AWS.
 
-2\. Desplegar Odoo 19 mediante Docker.
+2. Desplegar Odoo 19 mediante Docker.
 
-3\. Utilizar Amazon RDS para la base de datos.
+3. Utilizar Amazon RDS para la base de datos.
 
-4\. Utilizar Amazon EFS para almacenar archivos compartidos.
+4. Utilizar Amazon EFS para almacenar archivos compartidos.
 
-5\. Configurar alta disponibilidad y escalabilidad.
-
-
-
-\## Tecnologías utilizadas
+5. Configurar alta disponibilidad y escalabilidad.
 
 
 
-\- AWS
+## Tecnologías utilizadas
 
-\- Ubuntu Server
 
-\- Docker
 
-\- Odoo 19
+- AWS
 
-\- PostgreSQL
+- Ubuntu Server
 
-\- Git y GitHub
+- Docker
+
+- Odoo 19
+
+- PostgreSQL
+
+- Git y GitHub
 
