@@ -39,4 +39,3 @@ El objetivo es construir una infraestructura segura, escalable y de alta disponi
 - PostgreSQL
 
 - Git y GitHub
-
