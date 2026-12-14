@@ -46,3 +46,21 @@ La infraestructura se distribuirá entre dos zonas de disponibilidad de la regi�
 | Aplicación B | us-east-1b | 10.100.4.0/24 |
 | Datos A | us-east-1a | 10.100.5.0/24 |
 | Datos B | us-east-1b | 10.100.6.0/24 |
+
+## 6. Direccionamiento IP
+
+### Rango de la VPC
+
+La VPC utilizará el rango CIDR 10.100.0.0/16.
+
+Este rango dispone de 65.536 direcciones IPv4 posibles.
+
+### División en subredes
+
+Cada subred utilizará una máscara /24, que proporciona 256 direcciones IPv4 totales.
+
+AWS reserva 5 direcciones por subred, dejando 251 direcciones asignables.
+
+### Distribución
+
+Se crearán 6 subredes /24 distribuidas entre dos zonas de disponibilidad.
