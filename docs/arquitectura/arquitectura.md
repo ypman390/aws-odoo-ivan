@@ -27,3 +27,22 @@ El proyecto consiste en desplegar Odoo 19 en Amazon Web Services (AWS), utilizan
 ## 4. Zonas de disponibilidad
 
 La infraestructura se distribuirá entre dos zonas de disponibilidad de la región Norte de Virginia (us-east-1).
+
+## 5. Diseño de red
+
+### Red privada
+
+- Nombre: odoo-vpc
+- Región: us-east-1
+- Rango CIDR: 10.100.0.0/16
+
+### Distribución de subredes
+
+| Subred | Zona | CIDR |
+|---|---|---|
+| Pública A | us-east-1a | 10.100.1.0/24 |
+| Pública B | us-east-1b | 10.100.2.0/24 |
+| Aplicación A | us-east-1a | 10.100.3.0/24 |
+| Aplicación B | us-east-1b | 10.100.4.0/24 |
+| Datos A | us-east-1a | 10.100.5.0/24 |
+| Datos B | us-east-1b | 10.100.6.0/24 |
