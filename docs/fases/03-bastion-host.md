@@ -2,15 +2,15 @@
 
 ## 1. Objetivo
 
-Crear una instancia EC2 que nos permita acceder y administrar las futuras instancias privadas de Odoo mediante SSH, sin necesidad de exponerlas directamente a Internet.
+He creado una instancia Bastion para poder acceder por SSH a las máquinas privadas sin tener que exponerlas a Internet.
 
-## 2. Configuración de la instancia
+## 2. Configuración
 
-Hemos creado una instancia EC2 con la siguiente configuración:
+He creado una instancia EC2 con estos datos:
 
 - **Nombre:** odoo-bastion
 - **Sistema operativo:** Amazon Linux 2023
-- **Tipo de instancia:** t3.micro
+- **Tipo:** t3.micro
 - **VPC:** odoo-vpc
 - **Subred:** odoo-public-a
 - **IP pública:** habilitada
@@ -19,27 +19,12 @@ Hemos creado una instancia EC2 con la siguiente configuración:
 
 ## 3. Acceso SSH
 
-Hemos utilizado PowerShell desde Windows para conectarnos a la instancia mediante SSH.
+Me he conectado a la instancia desde PowerShell utilizando SSH y el usuario `ec2-user`.
 
-El usuario utilizado para la conexión es `ec2-user`.
+He comprobado la conexión ejecutando el comando `whoami`, que devuelve el usuario `ec2-user`.
 
-Una vez conectados, hemos comprobado el acceso ejecutando el comando `whoami`, que devuelve `ec2-user`.
+## 4. Resultado
 
-## 4. Función del Bastion
+He comprobado que puedo acceder al Bastion desde mi ordenador y utilizarlo como punto de entrada para conectarme a las instancias privadas mediante sus IP privadas.
 
-El Bastion actúa como punto de entrada para administrar los servidores privados.
-
-El funcionamiento será el siguiente:
-
-1. Nos conectamos desde nuestro ordenador al Bastion mediante su IP pública.
-2. Desde el Bastion accedemos a las instancias privadas utilizando sus IP privadas.
-3. Las instancias privadas no necesitan tener una IP pública para poder administrarlas.
-
-El grupo de seguridad SG-ODOO permite conexiones SSH únicamente desde SG-BASTION.
-
-## 5. Resultado
-
-La instancia `odoo-bastion` está creada y funcionando. Hemos comprobado que podemos acceder a ella desde nuestro ordenador mediante SSH.
-
-Con esto tenemos preparado el acceso de administración a nuestra infraestructura privada.
-
+De esta forma, las máquinas privadas no necesitan tener una IP pública para poder administrarlas.
